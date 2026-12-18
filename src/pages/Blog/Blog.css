@@ -19,11 +19,20 @@
     color: var(--primary-color);
 }
 
-.blog-list li {
-  display: block;
-  margin: 16px 0;
+.blog-list {
+  list-style-type: none;
 }
 
-.blog-list li h2 {
-  font-size: 22px;
+.blog-list li {
+  margin-bottom: 10px;
+}
+
+.blog-list li a {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Consolas';
+}
+
+.blog-list h2 {
+  margin-right: 5px;
 }

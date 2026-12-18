@@ -1,13 +1,26 @@
 import React from "react"
 import HTMLTag from "@/components/HTMLTag/HTMLTag"
 import { Link } from "react-router-dom"
-import Folder from "@/components/FileTree/Folder"
-import File from "@/components/FileTree/File"
+import matter from "gray-matter"
+
 import './Blog.css'
 
-const posts = [
-  { slug: "test-post", title: "Test post", date: "2026-13-01" },
-];
+const modules = import.meta.glob("../../posts/*.md", {
+  eager: true,
+  as: "raw",
+});
+
+const posts = Object.entries(modules).map(([path, raw]) => {
+  const slug = path.split("/").pop().replace(".md", "");
+  const data = matter(raw).data;
+
+  return {
+    slug,
+    data,
+  }
+});
+
+console.log(posts);
 
 function Blog() {
   return (
@@ -21,9 +34,9 @@ function Blog() {
       <ul className="blog-list">
         {posts.map(post => (
           <li key={post.slug} className="blog-post">
-            <Link to={`/blog/post/${post.slug}`} className="link" >
-              <h2>{post.title}</h2>
-              <small>{post.date}</small>
+            <Link to={`/blog/post/${post.slug}`}>
+              <h2>{post.data.title}</h2>
+              <p>{(new Date(post.data.date)).toDateString()}</p>
             </Link> 
           </li>
         ))}
