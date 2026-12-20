@@ -38,7 +38,7 @@ export default function Post() {
   return (
     <div className="container post">
       <h1>{first} <span>{second}</span></h1>
-      <strong>{date.toDateString()}</strong>
+      <strong>{date.toLocaleDateString()}</strong>
       <ReactMarkdown 
         remarkPlugins={[remarkMath]}
         rehypePlugins={[rehypeHighlight, rehypeUnwrapImages, rehypeMathjax]}

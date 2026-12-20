@@ -1,14 +1,19 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import useWindowResize from "@/hooks/useWindowResize";
+import useDailyTheme from "@/hooks/useDailyTheme";
 import HTMLTag from "@/components/HTMLTag/HTMLTag";
 import "./HeroSection.css";
 import Logo from '@/assets/logo.svg?react'
 
 function HeroSection() {
   const width = useWindowResize(window.innerWidth);
+  const theme = useDailyTheme();
 
   return (
-    <div className="hero__container">
+    <div 
+      className="hero__container"
+      style={{ backgroundImage: `url("${theme.image}")` }}
+    >
       <div className="hero">
         <div className="hero__text">
           <HTMLTag name="h1" className="hero-title">

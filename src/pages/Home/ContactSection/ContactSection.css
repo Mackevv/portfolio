@@ -58,11 +58,6 @@
     transition: all 0.3s;
 }
 
-.contact__social-media .twitter:hover svg {
-    fill: #1DA1F2;
-    transition: fill 0.3s ease;
-}
-
 .contact__social-media .instagram:hover svg {
     fill: url(#instagram-gradient);
 }

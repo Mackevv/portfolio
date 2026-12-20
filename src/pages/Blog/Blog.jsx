@@ -20,8 +20,6 @@ const posts = Object.entries(modules).map(([path, raw]) => {
   }
 });
 
-console.log(posts);
-
 function Blog() {
   return (
     <div className="container">
@@ -34,9 +32,9 @@ function Blog() {
       <ul className="blog-list">
         {posts.map(post => (
           <li key={post.slug} className="blog-post">
-            <Link to={`/blog/post/${post.slug}`}>
+            <Link to={`/blog/post/${post.slug}`} className="link">
               <h2>{post.data.title}</h2>
-              <p>{(new Date(post.data.date)).toDateString()}</p>
+              <p>{(new Date(post.data.date)).toLocaleDateString()}</p>
             </Link> 
           </li>
         ))}

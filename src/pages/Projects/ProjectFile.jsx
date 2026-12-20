@@ -1,4 +1,4 @@
-import { useState } from "react"
+import React, { useState } from "react"
 import useWindowResize from "@/hooks/useWindowResize"
 import File from "@/components/FileTree/File"
 import ProjectPopup from "./ProjectPopup/ProjectPopup"

@@ -1,3 +1,4 @@
+import React from "react"
 import Icon from "@/components/Icon"
 import useWindowResize from "@/hooks/useWindowResize"
 import './Folder.css'
