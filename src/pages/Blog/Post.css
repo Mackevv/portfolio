@@ -3,6 +3,11 @@
   margin-bottom: 100px; 
 }
 
+.post .post-date {
+  margin-bottom: 40px;
+  margin-top: 0;
+}
+
 .post h1 {
   font-size: 48px;
 }

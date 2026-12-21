@@ -25,6 +25,7 @@ yarn-debug.log*
 yarn-error.log*
 
 /src/assets/logo-strokes.svg
+/src/assets/icons/*
 
 # editor config
 /.idea

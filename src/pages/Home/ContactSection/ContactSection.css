@@ -62,6 +62,10 @@
     fill: url(#instagram-gradient);
 }
 
+.contact__social-media .linkedin:hover svg {
+    color: #0A66C2;
+}
+
 .contact__social-media a {
     display: flex;
     justify-content: center;

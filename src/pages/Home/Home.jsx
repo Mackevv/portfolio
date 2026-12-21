@@ -16,10 +16,9 @@ function Home() {
           <div className="about__content">
             <HTMLTag name="p">
               <p>
-                Hello! I am currently a first year computer science student at <a href="https://ensimag.grenoble-inp.fr/en" rel="noreferrer nofollow" className="link">Ensimag</a>, 
-                an engineering school located in Grenoble, France. My current
-                interests are cybersecurity and electronics but I am always 
-                willing to learn new science related things. I also studied general 
+                I am currently a second year computer science student at <a href="https://ensimag.grenoble-inp.fr/en" rel="noreferrer nofollow" className="link">Ensimag</a>, 
+                an engineering school located in France in Grenoble. I am interested in robotics 
+                but I am always willing to learn new science related things. I also studied general 
                 mathematics, physics and computer science theory during two years in 
                 CPGE.
               </p>

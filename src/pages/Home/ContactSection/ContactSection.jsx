@@ -91,6 +91,11 @@ function ContactSection() {
                   <Icon name="github" size={30}/>
                 </a>
               </li>
+              <li className="linkedin">
+                <a href="https://www.linkedin.com/in/kevin-mac%C3%A9-494303453/" className="link" target="_blank" rel="noreferrer">
+                  <Icon name="linkedin" size={30} />
+                </a>
+              </li>
             </ul>
           </HTMLTag>
         </div>

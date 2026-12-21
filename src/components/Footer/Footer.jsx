@@ -22,6 +22,9 @@ function Footer() {
           <a href="https://github.com/Mackevv" className="link" target="_blank" rel="noreferrer">
             <Icon name="github" size={20} />
           </a>
+          <a href="https://www.linkedin.com/in/kevin-mac%C3%A9-494303453/" className="link" target="_blank" rel="noreferrer">
+            <Icon name="linkedin" size={20} />
+          </a>
         </div>
       </HTMLTag>
     </footer>

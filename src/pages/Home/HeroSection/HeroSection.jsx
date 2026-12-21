@@ -25,7 +25,8 @@ function HeroSection() {
           <br/>
           <HTMLTag name="p">
             <p>
-              I am a french first year <strong>computer science</strong> student at <strong>Ensimag</strong>
+              Computer science students learning about <strong>systems, hardware architecture </strong>
+              & <strong>robotics</strong> enthusiast
             </p>
           </HTMLTag>
         </div>
