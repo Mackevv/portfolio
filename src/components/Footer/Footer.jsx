@@ -26,6 +26,9 @@ function Footer() {
             <Icon name="linkedin" size={20} />
           </a>
         </div>
+        <div className="footer-credits">
+          Background images credit <a href="https://x.com/cha_hanare" className="link">@cha_hanare</a>
+        </div>
       </HTMLTag>
     </footer>
   );
