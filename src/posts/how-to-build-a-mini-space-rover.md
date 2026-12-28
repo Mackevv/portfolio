@@ -18,7 +18,7 @@ uploads: [
     ]
 ---
 
-This project is inspired by HowToMechatronics tutorial [DIY Mars Perseverance Rover Replica – Arduino based Project](https://howtomechatronics.com/projects/diy-mars-perseverance-rover-replica-with-arduino/). Check out the previous link to see the full project. As I am starting to take an interest in robotics, I wanted to learn by doing a project related to space. However, the individual pieces were blocked behind a paywall. I decided to take this as a chance to learn how to design the components with a CAD software. In my case, I used Fusion360. The most time consuming part was to get the dimensions of the rover right, as the tutorial did not specified the 2D sketch of the pieces.
+This project is inspired by HowToMechatronics tutorial [DIY Mars Perseverance Rover Replica – Arduino based Project](https://howtomechatronics.com/projects/diy-mars-perseverance-rover-replica-with-arduino/). Check out the previous link to see the full project. As I am starting to take an interest in robotics, I wanted to learn by doing a project related to space. However, the mechanical pieces are not available for free. I decided to take this as a chance to learn how to design the components with a CAD software. In my case, I used Fusion360. The most time consuming part was to get the dimensions of the rover right, as the tutorial did not specified the 2D sketch of the pieces.
 
 ## 3D design
 
@@ -30,4 +30,5 @@ It still lacks one key component that will be mandatory to develop computer visi
 
 All the sketches are available for download at the end of the article. Some pieces have a right and left version, but because the rover is symmetric, I uploaded only the right side pieces. The piece named "Servo Support Front Drawing" also has a back version, but it's pipe hole is straight.
 
+The sketches doesn't give all the details for some pieces, because I didn't find how to incorporate conveniently intermediate sketches in the pdf. That's why I'm going to give more information below. Note that every components like the Servo Support or the DC Motor Wrapper can be adapted for the electronics and/or fasteners you own, but I'm sure you already knew that.
 

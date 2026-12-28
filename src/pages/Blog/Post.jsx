@@ -40,48 +40,50 @@ export default function Post() {
   const uploads = post.data.uploads;
 
   return (
-    <div className="container post">
-      <h1 className="post-title">{first} <span>{second}</span></h1>
-      <p className="post-date">{date.toLocaleDateString()}</p>
-      <ReactMarkdown 
-        remarkPlugins={[remarkMath]}
-        rehypePlugins={[rehypeHighlight, rehypeUnwrapImages, rehypeMathjax]}
-        components={{
-          a: ({ children, ...props }) => <a className="link link-explicit" target="_blank" {...props} >{children}</a>,
-          code: ({ className, ...props }) => {
-            if (className?.includes("language-math")) {
-              return <code className={className} {...props} />;
-            }
+    <div className="container">
+      <div className="post">
+        <h1 className="post-title">{first} <span>{second}</span></h1>
+        <p className="post-date">{date.toLocaleDateString()}</p>
+        <ReactMarkdown 
+          remarkPlugins={[remarkMath]}
+          rehypePlugins={[rehypeHighlight, rehypeUnwrapImages, rehypeMathjax]}
+          components={{
+            a: ({ children, ...props }) => <a className="link link-explicit" target="_blank" {...props} >{children}</a>,
+            code: ({ className, ...props }) => {
+              if (className?.includes("language-math")) {
+                return <code className={className} {...props} />;
+              }
 
-            return <Code className={className} {...props} />;
-          },
-          img: ({ alt, ...props }) => (
-            <figure className="image-wrapper">
-              <img alt={alt} {...props}/>
-              <figcaption>{alt}</figcaption>
-            </figure>)
-        }}
-      >
-        {post.content}
-      </ReactMarkdown>
-      {uploads ?
-        <>
-          <h3 className="post-download">Right click to download</h3>
-          <Folder key="files" dirname="files" downloadable={true}>
-            {uploads.map(upload => (
-              <a href={postFilePath + upload.filename + '.' + upload.ext} className="link" download>
-                <File 
-                  key={upload.filename} 
-                  name={upload.filename}
-                  ext={upload.ext}
-                  url={postFilePath + upload.filename + '.' + upload.ext}
-                  createdAt={date.toLocaleDateString()} 
-                />
-              </a>
-            ))}
-          </Folder>
-        </> : ""
-      }
+              return <Code className={className} {...props} />;
+            },
+            img: ({ alt, ...props }) => (
+              <figure className="image-wrapper">
+                <img alt={alt} {...props}/>
+                <figcaption>{alt}</figcaption>
+              </figure>)
+          }}
+        >
+          {post.content}
+        </ReactMarkdown>
+        {uploads ?
+          <>
+            <h3 className="post-download">Right click to download</h3>
+            <Folder key="files" dirname="files" downloadable={true}>
+              {uploads.map(upload => (
+                <a href={postFilePath + upload.filename + '.' + upload.ext} className="link" download>
+                  <File 
+                    key={upload.filename} 
+                    name={upload.filename}
+                    ext={upload.ext}
+                    url={postFilePath + upload.filename + '.' + upload.ext}
+                    createdAt={date.toLocaleDateString()} 
+                  />
+                </a>
+              ))}
+            </Folder>
+          </> : ""
+        }
+        </div> 
     </div>
   );
 };

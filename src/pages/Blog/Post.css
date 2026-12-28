@@ -1,6 +1,12 @@
+.container:has(.post) {
+  display: flex;
+  justify-content: center;
+}
+
 .post {
   margin-top: 150px;
   margin-bottom: 100px; 
+  max-width: 1000px;
 }
 
 .post .post-date {
