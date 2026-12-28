@@ -10,7 +10,7 @@ function ProjectFile({ name, desc, techstack, size, createdAt, link, repo, isOpe
   return (
     <>
       <div onClick={onOpen}>
-        <File name={name} size={size} createdAt={createdAt} />
+        <File name={name} size={size} ext="zip" createdAt={createdAt} />
       </div>
       <ProjectPopup 
         isOpen={isOpen} 

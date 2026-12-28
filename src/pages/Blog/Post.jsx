@@ -9,6 +9,8 @@ import remarkMath from "remark-math"
 import rehypeMathjax from "rehype-mathjax"
 
 import Code from "@/components/Code/Code"
+import Folder from "@/components/FileTree/Folder"
+import File from "@/components/FileTree/File"
 import { splitSentenceInMiddle } from "@/utils/utils.js"
 import "./Post.css"
 
@@ -31,9 +33,11 @@ const posts = Object.entries(modules).map(([path, raw]) => {
 export default function Post() {
   const { slug } = useParams()
   const post = posts.find(p => p.slug === slug)
+  const postFilePath = "/posts/files/";
 
   const [first, second] = splitSentenceInMiddle(post.data.title)
   const date = new Date(post.data.date)
+  const uploads = post.data.uploads;
 
   return (
     <div className="container post">
@@ -43,7 +47,7 @@ export default function Post() {
         remarkPlugins={[remarkMath]}
         rehypePlugins={[rehypeHighlight, rehypeUnwrapImages, rehypeMathjax]}
         components={{
-          a: ({ children, ...props }) => <a className="link" {...props} >{children}</a>,
+          a: ({ children, ...props }) => <a className="link link-explicit" target="_blank" {...props} >{children}</a>,
           code: ({ className, ...props }) => {
             if (className?.includes("language-math")) {
               return <code className={className} {...props} />;
@@ -60,6 +64,24 @@ export default function Post() {
       >
         {post.content}
       </ReactMarkdown>
+      {uploads ?
+        <>
+          <h3 className="post-download">Right click to download</h3>
+          <Folder key="files" dirname="files" downloadable={true}>
+            {uploads.map(upload => (
+              <a href={postFilePath + upload.filename + '.' + upload.ext} className="link" download>
+                <File 
+                  key={upload.filename} 
+                  name={upload.filename}
+                  ext={upload.ext}
+                  url={postFilePath + upload.filename + '.' + upload.ext}
+                  createdAt={date.toLocaleDateString()} 
+                />
+              </a>
+            ))}
+          </Folder>
+        </> : ""
+      }
     </div>
   );
 };

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React, { useState } from "react";
 import "./Code.css"
 
 // Extract code text from rehype light html formatting

@@ -132,6 +132,11 @@ p {
   color: var(--white);
 }
 
+.link-explicit {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
 .icon-png {
   object-fit: contain; /* keeps aspect ratio */
 }
