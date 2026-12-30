@@ -58,7 +58,7 @@
     transition: all 0.3s;
 }
 
-.contact__social-media .instagram:hover svg {
+.contact__social-media .instagram:hover .icon path {
     fill: url(#instagram-gradient);
 }
 

@@ -26,7 +26,7 @@ const projects = {
     {
       name: "perseverance-rover",
       desc: "A miniature space rover inspired by the NASA Perseverance rover. Controlled by a remote controller and automatic driving features.",
-      techstack: ["Arduino"],
+      techstack: ["Fusion360", "Cpp", "Ros"],
       link: "/blog/post/how-to-build-a-mini-space-rover",
       repo: null,
       size: "1Ko",
