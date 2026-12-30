@@ -15,7 +15,7 @@ function useDailyTheme() {
 
     const themeIndex = today % themes.length;
 
-    return themes[themeIndex];
+    return themes[8];
   }, []);
 
   return theme;

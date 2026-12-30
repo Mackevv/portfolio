@@ -27,6 +27,11 @@
   font-size: 30px;
 }
 
+.post h3 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
 .post p {
   margin: 10px 0;
 }
@@ -53,9 +58,4 @@
 
 .post .image-wrapper figcaption {
   text-align: center;
-}
-
-.post-download {
-  margin-top: 30px;
-  margin-bottom: 10px;
 }

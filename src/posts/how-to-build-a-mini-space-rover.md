@@ -32,3 +32,14 @@ All the sketches are available for download at the end of the article. Some piec
 
 The sketches doesn't give all the details for some pieces, because I didn't find how to incorporate conveniently intermediate sketches in the pdf. That's why I'm going to give more information below. Note that every components like the Servo Support or the DC Motor Wrapper can be adapted for the electronics and/or fasteners you own, but I'm sure you already knew that.
 
+### Suspension Delta
+
+Below are the angle and dimension of the base sketch for the Suspension Delta piece.
+![Suspension Delta base sketch](/posts/posts-images/rover02.png)
+
+### DC Motor Wrapper Out
+
+I designed the DC Motor Wrapper Out piece in one body then split it using the splitting tool. To start the arch, just sketch to rectangle on top of each other and start an ellipse in a perpendicular plan, where you project the previous rectangle to fix the ellipse on it. Finally, I drew a vertical line to the center of the ellipse to extrude only the significative part of the arch, and then continue designing the top part.
+
+![Arch support](/posts/posts-images/rover03.png)
+![Arc using ellipse](/posts/posts-images/rover04.png)
